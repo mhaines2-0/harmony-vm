@@ -328,7 +328,7 @@ The following documents comprise the original Harmony VM architectural specifica
 
 - [Figure 1 – Architectural Overview of the Harmony Machine](Fig.%201%20-%20Architectural%20Overview%20of%20the%20Harmony%20Machine.pdf)
 
-- [Figure B – Governor–Associator Interface and Processing Sequence]([FIG%20B%20%E2%80%93%20Governor%E2%80%93Associator%20Interface%20and%20Processing%20Sequence.pdf](https://github.com/mhaines2-0/harmony-vm/blob/main/FIG%20B%20%E2%80%93%20Governor%E2%80%93Associator%20Interface%20and%20Processing%20Sequence.pdf))
+- [Figure B – Governor–Associator Interface and Processing Sequence]((https://github.com/mhaines2-0/harmony-vm/blob/main/FIG%20B%20%E2%80%93%20Governor%E2%80%93Associator%20Interface%20and%20Processing%20Sequence.pdf)
 
 - [Project Development Roadmap](ROADMAP.md)
 
