@@ -318,12 +318,21 @@ Technical criticism, identification of existing equivalent mechanisms and demons
 The objective is not to defend the original architecture against criticism, but to determine its practical value and improve it wherever possible.
 
 ## 17. Supporting Documentation
+The following documents comprise the original Harmony VM architectural specification and supporting documentation.
 
-The original architectural documentation comprises:
+**Australian Provisional Patent Application No. 2025906249**
 
-- Harmony Machine: System and Method for Governance of Non-Deterministic Computation.
-- Figure 1: Architectural Overview of the Harmony Machine.
-- Figure B: Governor–Associator Interface and Processing Sequence.
+**Filing date:** 12 December 2025
+
+- [Harmony Machine: System and Method for Governance of Non-Deterministic Computation – Original Provisional Patent Specification](Harmony_Architecture_Provisional_Patent_Specification_Filed_12_Dec_2025%2820261130-101124%29.pdf)
+
+- [Figure 1 – Architectural Overview of the Harmony Machine](Fig.%201%20-%20Architectural%20Overview%20of%20the%20Harmony%20Machine.pdf)
+
+- [Figure B – Governor–Associator Interface and Processing Sequence](FIG%20B%20%E2%80%93%20Governor%E2%80%93Associator%20Interface%20and%20Processing%20Sequence.pdf)
+
+- [Project Development Roadmap](ROADMAP.md)
+
+The documents are made available to facilitate independent technical evaluation, comparative assessment and collaborative development of an open, vendor-neutral computational governance architecture.
 - Project Development Roadmap.
 
 ## 18. Contact
