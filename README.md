@@ -324,7 +324,7 @@ The following documents comprise the original Harmony VM architectural specifica
 
 **Filing date:** 12 December 2025
 
-- [Harmony Machine: System and Method for Governance of Non-Deterministic Computation – Original Provisional Patent Specification](Harmony_Architecture_Provisional_Patent_Specification_Filed_12_Dec_2025%2820261130-101124%29.pdf)
+- [Harmony Machine: System and Method for Governance of Non-Deterministic Computation – Original Provisional Patent Specification](https://github.com/mhaines2-0/harmony-vm/blob/main/Harmony_Architecture_Provisional_Patent_Specification_Filed_12_Dec_2025.pdf)
 
 - [Figure 1 – Architectural Overview of the Harmony Machine](Fig.%201%20-%20Architectural%20Overview%20of%20the%20Harmony%20Machine.pdf)
 
